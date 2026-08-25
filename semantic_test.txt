@@ -1,0 +1,10 @@
+INT x = 3;
+
+def INT square(INT value) {
+    return value * value;
+}
+
+def main() {
+    INT y = square(x);
+    println(y);
+}

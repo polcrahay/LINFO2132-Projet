@@ -1,0 +1,15 @@
+def INT foo() {
+
+    INT value = 20;
+
+    return value;
+}
+
+def main() {
+
+    INT value = 10;
+
+    println(value);
+    println(foo());
+    println(value);
+}
